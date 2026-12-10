@@ -27,12 +27,14 @@ body {
 .brand { color: #f3f3f3; font-size: 19px; font-weight: 700; text-decoration: none; }
 .nav-links { display: flex; gap: 0; }
 .nav-links a { color: #b3b3b3; text-decoration: none; padding: 15px 14px; }
+.nav-links a[aria-current="page"] { color: var(--blue); }
 .nav-links a:hover, .brand:hover { color: #fff; }
 .menu-button { display: none; border: 1px solid #4a4a4a; border-radius: 4px; background: #202020; color: #eee; font-size: 19px; padding: 3px 8px; }
 
 .intro { display: grid; grid-template-columns: 195px 1fr; gap: 30px; padding: 46px 0 29px; }
 .portrait { display: block; width: 180px; height: 180px; border: 1px solid #333; border-radius: 4px; object-fit: cover; }
-.intro h1 { margin: 0 0 18px; font-size: 31px; font-weight: 700; line-height: 1.15; }
+.blog { padding: 46px 0; }
+h1 { margin: 0 0 18px; font-size: 31px; font-weight: 700; line-height: 1.15; }
 .intro p { margin: 0 0 12px; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .links a, a { color: var(--blue); text-decoration: none; }
@@ -81,6 +83,7 @@ footer span { float: right; }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 9px 14px; }
   .intro { grid-template-columns: 1fr; gap: 20px; padding-top: 32px; }
+  .blog { padding-top: 32px; }
   .portrait { width: 126px; height: 126px; }
   .timeline-list li { grid-template-columns: 1fr; gap: 2px; }
   .timeline-list time { grid-row: 2; }
